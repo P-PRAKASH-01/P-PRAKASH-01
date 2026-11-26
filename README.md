@@ -30,6 +30,7 @@ Building products that solve real-world problems using AI and modern web technol
 ---
 
 ### 🏆 Certifications & Achievements
+- **GitHub Foundations Certified**
 - **NPTEL** Certified
 - **Spoken Tutorial, IIT Bombay** - Java, RDBMS, C++ Advanced
 - 🏅 **Space Apps Challenge 2025** - 48hrs Hackathon Participant @ SNS College
